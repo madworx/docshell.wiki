@@ -1,5 +1,7 @@
 # Shell and operating system compatability report
+
 ## Alpine Linux
+
 | Operating system  | bash       | dash         | loksh   | mksh    | zsh       |
 +-------------------|------------|--------------|---------|---------|-----------+
 | Alpine Linux Edge | ✓4.4.19-r1 | ✓0.5.10.2-r0 | ✓6.3-r0 | ✓56c-r0 | ✓5.5.1-r0 |
@@ -10,7 +12,9 @@
 | Alpine Linux 3.3  | ✓4.3.42-r6 |              |         | ✓51-r1  | ✓5.2-r1   |
 | Alpine Linux 3.2  | ✓4.3.33-r2 |              |         | ✓50b-r0 | ✓5.0.7-r0 |
 | Alpine Linux 3.1  | ✓4.3.30-r1 |              |         | ✓50b-r0 | ✓5.0.7-r0 |
+
 ## Bash
+
 | Operating system | bash       |
 +------------------|------------+
 | Bash 5.0-alpha   | ✓5.0-alpha |
