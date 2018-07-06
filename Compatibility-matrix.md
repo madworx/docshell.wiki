@@ -1,6 +1,9 @@
 # Shell and operating system compatability report
 
+This report was generated at 2018-07-06 04:16:47, from git commit [b370a40](https://github.com/madworx/docshell/commit/b370a406a302d1339d594766e3db86d47acbb086).
+
 ## Alpine Linux
+
 | Operating system  | bash       | dash         | loksh   | mksh    | zsh       |
 |-------------------|------------|--------------|---------|---------|-----------|
 | Alpine Linux Edge | ✓4.4.19-r1 | ✓0.5.10.2-r0 | ✓6.3-r0 | ✓56c-r0 | ✓5.5.1-r0 |
@@ -13,7 +16,10 @@
 | Alpine Linux 3.1  | ✓4.3.30-r1 |              |         | ✓50b-r0 | ✓5.0.7-r0 |
 
 
+
 ## Bash
+Multiple versions of the `bash` shell, compiled and run on [debian/buster](https://wiki.debian.org/DebianBuster).
+
 | Operating system | bash       |
 |------------------|------------|
 | Bash 5.0-alpha   | ✓5.0-alpha |
@@ -45,14 +51,19 @@
 | Bash 2.01        | ✓2.01      |
 
 
+
 ## CentOS
+
 | Operating system | bash    | dash   | ksh       | mksh    | zsh           |
 |------------------|---------|--------|-----------|---------|---------------|
 | CentOS 7         | ✓30.el7 |        | ✓137.el7  | ✓8.el7  | ✓28.el7       |
 | CentOS 6         | ✓48.el6 | ✓4.el6 | ✓37.el6_9 | ✓11.el6 | ✓8.el6.centos |
 
 
+
 ## Debian
+[Current](https://www.debian.org/releases/) and [old/archived](https://hub.docker.com/r/madworx/debian-archive/) versions of the Debian GNU/Linux operating system.
+
 | Operating system      | bash                 | dash         | ksh               | mksh             | pdksh            | posh       | yash    | zsh              |
 |-----------------------|----------------------|--------------|-------------------|------------------|------------------|------------|---------|------------------|
 | Debian unstable (Sid) | ✓4.4.18-3.1          | ✓0.5.8-2.10  | ✓93u+20120801-3.1 | ✓56c-1           |                  | ✓0.13.1    | ✓2.47-1 | ✓5.5.1-1+b1      |
@@ -65,21 +76,28 @@
 | Debian 4.0 (Etch)     | ✓3.1dfsg-8           | ✓0.5.3-7     | ✓93r-1            | ✓28.0-3          | ✓5.2.14-20       | ✓0.5.4     |         | ✓4.3.2-25        |
 
 
+
 ## NetBSD
+The [NetBSD](http://www.netbsd.org) operating system, using the (madworx/netbsd)[https://hub.docker.com/r/madworx/netbsd/] docker images.
+
 | Operating system | bash    | dash     | mksh | pdksh      | posh    | zsh       |
 |------------------|---------|----------|------|------------|---------|-----------|
 | NetBSD 7.1.2     | ✓4.4.18 | ✓0.5.9.1 | ✓56c | ✓5.2.14nb7 | ✕0.12.5 | ✓5.4.2nb1 |
 | NetBSD 6.1.5     | ✓4.4.18 | ✓0.5.9.1 | ✓56c | ✓5.2.14nb7 | ✕0.12.5 | ✓5.4.2nb1 |
 
 
+
 ## OpenSUSE
+
 | Operating system    | bash           | dash             | ksh              | mksh           | zsh               |
 |---------------------|----------------|------------------|------------------|----------------|-------------------|
 | OpenSUSE Tumbleweed | ✓4.4-106.1     | ✓0.5.9.1-1.2     | ✓93vu-1.2        | ✓56c-1.2       | ✓5.5.1-1.2        |
 | OpenSUSE Leap       | ✓4.4-lp150.7.8 | ✓0.5.8-lp150.1.9 | ✓93vu-lp150.1.18 | ✓56c-lp150.1.1 | ✓5.3.1-lp150.1.22 |
 
 
+
 ## Ubuntu
+
 | Operating system           | bash             | dash              | ksh                            | mksh         | pdksh             | posh    | yash          | zsh               |
 |----------------------------|------------------|-------------------|--------------------------------|--------------|-------------------|---------|---------------|-------------------|
 | Ubuntu 18.04 LTS (Bionic)  | ✓4.4.18-2ubuntu1 | ✓0.5.8-2.10       | ✓93u+20120801-3.1ubuntu1       | ✓56c-1       |                   | ✓0.13.1 | ✓2.46-1       | ✓5.4.2-3ubuntu3   |
@@ -89,5 +107,6 @@
 | Ubuntu 16.04 LTS (Xenial)  | ✓4.3-14ubuntu1.2 | ✓0.5.8-2.1ubuntu2 | ✓93u+20120801-2ubuntu0.16.04.1 | ✓52c-2       |                   | ✓0.12.6 | ✓2.39-1build1 | ✓5.1.1-1ubuntu2.2 |
 | Ubuntu 14.04 LTS (Trusty)  | ✓4.3-7ubuntu1.7  | ✓0.5.7-4ubuntu1   | ✓93u+20120801-1ubuntu0.14.04.1 | ✓46-2ubuntu3 | ✓46-2ubuntu3      | ✓0.12.3 | ✓2.35-2       | ✓5.0.2-3ubuntu6.2 |
 | Ubuntu 12.04 LTS (Precise) | ✓4.2-2ubuntu2.6  | ✓0.5.7-2ubuntu2   | ✓93u-1                         | ✓40.4-3      | ✓5.2.14-26ubuntu1 | ✓0.10   | ✓2.29-1       | ✓4.3.17-1ubuntu1  |
+
 
 
