@@ -1,8 +1,9 @@
 # Shell and operating system compatability report
 
-This report was generated at 2018-07-11 06:15:31, from git commit [01b6336](https://github.com/madworx/docshell/commit/01b63366503467d9d63c2efed61cf59dc469c7be).
+This report was generated at 2018-07-11 18:14:38, from git commit [60de5da](https://github.com/madworx/docshell/commit/60de5da17b80642e838817a60ef6c4923c434346).
 
 ## Alpine Linux
+Alpine
 
 | Operating system  | bash       | dash         | loksh   | mksh    | zsh       |
 |-------------------|------------|--------------|---------|---------|-----------|
@@ -31,6 +32,7 @@ Multiple versions of the `bash` shell, compiled and run on [debian/buster](https
 
 
 ## CentOS
+CentOS
 
 | Operating system | bash    | dash   | ksh       | mksh    | zsh           |
 |------------------|---------|--------|-----------|---------|---------------|
@@ -56,7 +58,7 @@ Multiple versions of the `bash` shell, compiled and run on [debian/buster](https
 
 
 ## NetBSD
-The [NetBSD](http://www.netbsd.org) operating system, using the (madworx/netbsd)[https://hub.docker.com/r/madworx/netbsd/] docker images.
+The [NetBSD](http://www.netbsd.org) operating system, using the [madworx/netbsd](https://hub.docker.com/r/madworx/netbsd/) docker images.
 
 | Operating system | bash    | dash     | mksh | pdksh      | posh    | zsh       |
 |------------------|---------|----------|------|------------|---------|-----------|
@@ -66,6 +68,7 @@ The [NetBSD](http://www.netbsd.org) operating system, using the (madworx/netbsd)
 
 
 ## OpenSUSE
+OpenSUSE
 
 | Operating system    | bash           | dash             | ksh              | mksh           | zsh              |
 |---------------------|----------------|------------------|------------------|----------------|------------------|
@@ -75,6 +78,7 @@ The [NetBSD](http://www.netbsd.org) operating system, using the (madworx/netbsd)
 
 
 ## Ubuntu
+Ubuntu
 
 | Operating system           | bash             | dash              | ksh                            | mksh         | pdksh             | posh    | yash          | zsh               |
 |----------------------------|------------------|-------------------|--------------------------------|--------------|-------------------|---------|---------------|-------------------|
