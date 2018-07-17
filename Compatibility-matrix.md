@@ -1,6 +1,6 @@
 # Shell and operating system compatability report
 
-This report was generated at 2018-07-11 18:22:22, from git commit [eac17ce](https://github.com/madworx/docshell/commit/eac17ceb230d774f02a0e5ec97e914fefca99ed1).
+This report was generated at 2018-07-17 11:13:32, from git commit [6699a6c](https://github.com/madworx/docshell/commit/6699a6c46e76301a16d3f95353ba4000f5940d4f).
 
 ## Alpine Linux
 Alpine
@@ -72,7 +72,7 @@ OpenSUSE
 
 | Operating system    | bash           | dash             | ksh              | mksh           | zsh              |
 |---------------------|----------------|------------------|------------------|----------------|------------------|
-| OpenSUSE Tumbleweed | ✓4.4-106.1     | ✓0.5.9.1-1.2     | ✓93vu-1.2        | ✓56c-1.2       | ✓5.5.1-1.2       |
+| OpenSUSE Tumbleweed | ✓4.4-106.1     | ✓0.5.9.1-1.2     | ✓93vu-1.2        | ✓56c-2.1       | ✓5.5.1-1.2       |
 | OpenSUSE Leap       | ✓4.4-lp150.7.8 | ✓0.5.8-lp150.1.9 | ✓93vu-lp150.1.18 | ✓56c-lp150.1.1 | ✓5.5-lp150.2.3.1 |
 
 
