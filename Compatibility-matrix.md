@@ -1,6 +1,6 @@
 # Shell and operating system compatability report
 
-This report was generated at 2018-07-18 10:27:48, from git commit [a0594ad](https://github.com/madworx/docshell/commit/a0594ad2c948b9d4b247238781046ea44c5278d3).
+This report was generated at 2018-07-23 10:18:21, from git commit [9e05920](https://github.com/madworx/docshell/commit/9e05920c2e78a7f545bbcf22833bc1d6ff7dbc76).
 
 ## Alpine Linux
 Alpine
@@ -57,6 +57,14 @@ CentOS
 
 
 
+## Minix
+
+| Operating system | bash | mksh | pdksh      | posh    | zsh    |
+|------------------|------|------|------------|---------|--------|
+| Minix 3.3.0      | ✓4.3 | ✓49  | ✓5.2.14nb5 | ✕0.12.2 | ✓5.0.5 |
+
+
+
 ## NetBSD
 The [NetBSD](http://www.netbsd.org) operating system, using the [madworx/netbsd](https://hub.docker.com/r/madworx/netbsd/) docker images.
 
@@ -72,7 +80,7 @@ OpenSUSE
 
 | Operating system    | bash           | dash             | ksh              | mksh           | zsh              |
 |---------------------|----------------|------------------|------------------|----------------|------------------|
-| OpenSUSE Tumbleweed | ✓4.4-106.1     | ✓0.5.9.1-1.2     | ✓93vu-1.2        | ✓56c-2.1       | ✓5.5.1-1.2       |
+| OpenSUSE Tumbleweed | ✓4.4-107.1     | ✓0.5.9.1-1.2     | ✓93vu-1.2        | ✓56c-2.1       | ✓5.5.1-1.2       |
 | OpenSUSE Leap       | ✓4.4-lp150.7.8 | ✓0.5.8-lp150.1.9 | ✓93vu-lp150.1.18 | ✓56c-lp150.1.1 | ✓5.5-lp150.2.3.1 |
 
 
