@@ -1,6 +1,6 @@
 # Shell and operating system compatability report
 
-This report was generated at 2018-07-23 10:18:21, from git commit [9e05920](https://github.com/madworx/docshell/commit/9e05920c2e78a7f545bbcf22833bc1d6ff7dbc76).
+This report was generated at 2018-08-08 13:42:20, from git commit [47012e2](https://github.com/madworx/docshell/commit/47012e20770f1ecf5ad1a275187e608891ddc4b2).
 
 ## Alpine Linux
 Alpine
@@ -68,10 +68,10 @@ CentOS
 ## NetBSD
 The [NetBSD](http://www.netbsd.org) operating system, using the [madworx/netbsd](https://hub.docker.com/r/madworx/netbsd/) docker images.
 
-| Operating system | bash    | dash      | mksh | pdksh      | posh    | zsh       |
-|------------------|---------|-----------|------|------------|---------|-----------|
-| NetBSD 7.1.2     | ✓4.4.18 | ✓0.5.9.1  | ✓56c | ✓5.2.14nb7 | ✕0.12.5 | ✓5.4.2nb1 |
-| NetBSD 6.1.5     |         | ✓0.5.10.2 | ✓56c | ✓5.2.14nb7 | ✕0.12.5 | ✓5.5.1    |
+| Operating system | dash      | mksh | pdksh      | posh    | zsh    |
+|------------------|-----------|------|------------|---------|--------|
+| NetBSD 7.1.2     | ✓0.5.10.2 | ✓56c | ✓5.2.14nb7 | ✕0.12.5 | ✓5.5.1 |
+| NetBSD 6.1.5     | ✓0.5.10.2 | ✓56c | ✓5.2.14nb7 | ✕0.12.5 | ✓5.5.1 |
 
 
 
