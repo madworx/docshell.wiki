@@ -1,6 +1,6 @@
 # Shell and operating system compatability report
 
-This report was generated at 2019-09-11 18:48:23, from git commit [d16b16a](https://github.com/madworx/docshell/commit/d16b16af37d8d62b5468bb2237417b5fb7229848).
+This report was generated at 2019-09-11 18:57:43, from git commit [3c314b8](https://github.com/madworx/docshell/commit/3c314b8be3be53d79dbbfbb1b30ea3b8ebe04310).
 
 ## Alpine Linux
 Alpine
@@ -131,18 +131,19 @@ OpenSUSE
 ## Ubuntu
 Ubuntu
 
-| Operating system           | bash                | dash              | ksh                            | mksh         | pdksh             | posh    | yash          | zsh                |
-|----------------------------|---------------------|-------------------|--------------------------------|--------------|-------------------|---------|---------------|--------------------|
-| Ubuntu 18.04 LTS (Bionic)  | ✅4.4.18-2ubuntu1.2, | ✅0.5.8-2.10       | ✅93u+20120801-3.1ubuntu1       | ✅56c-1       |                   | ✅0.13.1 | ✅2.46-1       | ✅5.4.2-3ubuntu3.1, |
-|                            | ✅4.4.18-2ubuntu1    |                   |                                |              |                   |         |               | ✅5.4.2-3ubuntu3    |
-| Ubuntu 17.10 (Artful)      | ✅4.4-5ubuntu1       | ✅0.5.8-2.3ubuntu1 | ✅93u+20120801-3.1ubuntu1       | ✅56-1        |                   | ✅0.12.6 | ✅2.45-3       | ✅5.2-5ubuntu1.2    |
-| Ubuntu 17.04 (Zesty)       | ✅4.4-2ubuntu1.1     | ✅0.5.8-2.3ubuntu1 |                                |              |                   |         |               |                    |
-| Ubuntu 16.10 (Yakkety)     | ✅4.3-15ubuntu1.1    | ✅0.5.8-2.3ubuntu1 |                                |              |                   |         |               |                    |
-| Ubuntu 16.04 LTS (Xenial)  | ✅4.3-14ubuntu1.4,   | ✅0.5.8-2.1ubuntu2 | ✅93u+20120801-2ubuntu0.16.04.1 | ✅52c-2       |                   | ✅0.12.6 | ✅2.39-1build1 | ✅5.1.1-1ubuntu2.3, |
-|                            | ✅4.3-14ubuntu1.2    |                   |                                |              |                   |         |               | ✅5.1.1-1ubuntu2.2  |
-| Ubuntu 14.04 LTS (Trusty)  | ✅4.3-7ubuntu1.7     | ✅0.5.7-4ubuntu1   | ✅93u+20120801-1ubuntu0.14.04.1 | ✅46-2ubuntu3 | ✅46-2ubuntu3      | ✅0.12.3 | ✅2.35-2       | ✅5.0.2-3ubuntu6.3, |
-|                            |                     |                   |                                |              |                   |         |               | ✅5.0.2-3ubuntu6.2  |
-| Ubuntu 12.04 LTS (Precise) | ✅4.2-2ubuntu2.6     | ✅0.5.7-2ubuntu2   | ✅93u-1                         | ✅40.4-3      | ✅5.2.14-26ubuntu1 | ✅0.10   | ✅2.29-1       | ✅4.3.17-1ubuntu1   |
+| Operating system           | bash                | dash               | ksh                            | mksh         | pdksh             | posh    | yash          | zsh                |
+|----------------------------|---------------------|--------------------|--------------------------------|--------------|-------------------|---------|---------------|--------------------|
+| Ubuntu Disco               | ✅5.0-3ubuntu1.1     | ✅0.5.10.2-4ubuntu1 | ✅93u+20120801-3.1ubuntu1       | ✅57-1        |                   | ✅0.13.2 | ✅2.48-1       | ✅5.5.1-1ubuntu3    |
+| Ubuntu 18.04 LTS (Bionic)  | ✅4.4.18-2ubuntu1.2, | ✅0.5.8-2.10        | ✅93u+20120801-3.1ubuntu1       | ✅56c-1       |                   | ✅0.13.1 | ✅2.46-1       | ✅5.4.2-3ubuntu3.1, |
+|                            | ✅4.4.18-2ubuntu1    |                    |                                |              |                   |         |               | ✅5.4.2-3ubuntu3    |
+| Ubuntu 17.10 (Artful)      | ✅4.4-5ubuntu1       | ✅0.5.8-2.3ubuntu1  | ✅93u+20120801-3.1ubuntu1       | ✅56-1        |                   | ✅0.12.6 | ✅2.45-3       | ✅5.2-5ubuntu1.2    |
+| Ubuntu 17.04 (Zesty)       | ✅4.4-2ubuntu1.1     | ✅0.5.8-2.3ubuntu1  |                                |              |                   |         |               |                    |
+| Ubuntu 16.10 (Yakkety)     | ✅4.3-15ubuntu1.1    | ✅0.5.8-2.3ubuntu1  |                                |              |                   |         |               |                    |
+| Ubuntu 16.04 LTS (Xenial)  | ✅4.3-14ubuntu1.4,   | ✅0.5.8-2.1ubuntu2  | ✅93u+20120801-2ubuntu0.16.04.1 | ✅52c-2       |                   | ✅0.12.6 | ✅2.39-1build1 | ✅5.1.1-1ubuntu2.3, |
+|                            | ✅4.3-14ubuntu1.2    |                    |                                |              |                   |         |               | ✅5.1.1-1ubuntu2.2  |
+| Ubuntu 14.04 LTS (Trusty)  | ✅4.3-7ubuntu1.7     | ✅0.5.7-4ubuntu1    | ✅93u+20120801-1ubuntu0.14.04.1 | ✅46-2ubuntu3 | ✅46-2ubuntu3      | ✅0.12.3 | ✅2.35-2       | ✅5.0.2-3ubuntu6.3, |
+|                            |                     |                    |                                |              |                   |         |               | ✅5.0.2-3ubuntu6.2  |
+| Ubuntu 12.04 LTS (Precise) | ✅4.2-2ubuntu2.6     | ✅0.5.7-2ubuntu2    | ✅93u-1                         | ✅40.4-3      | ✅5.2.14-26ubuntu1 | ✅0.10   | ✅2.29-1       | ✅4.3.17-1ubuntu1   |
 
 
 
