@@ -188,6 +188,100 @@ ok centos:7 mksh:8.el7
 ok centos:7 zsh:31.el7
 ./test-all.sh alpine | \
 	./process-test-results.pl 
+1..45
+ok alpine:3.1 bash:4.3.30-r1
+ok alpine:3.1 mksh:50b-r0
+ok alpine:3.1 zsh:5.0.7-r0
+ok alpine:3.2 bash:4.3.33-r2
+ok alpine:3.2 mksh:50b-r0
+ok alpine:3.2 zsh:5.0.7-r0
+ok alpine:3.3 bash:4.3.42-r6
+ok alpine:3.3 mksh:51-r1
+ok alpine:3.3 zsh:5.2-r1
+ok alpine:3.4 bash:4.3.42-r5
+ok alpine:3.4 mksh:52c-r0
+ok alpine:3.4 zsh:5.2-r2
+ok alpine:3.5 bash:4.3.46-r5
+ok alpine:3.5 loksh:6.0-r0
+ok alpine:3.5 mksh:54-r1
+ok alpine:3.5 zsh:5.2-r4
+ok alpine:3.6 bash:4.3.48-r1
+ok alpine:3.6 loksh:6.1-r0
+ok alpine:3.6 mksh:55-r0
+ok alpine:3.6 zsh:5.3.1-r1
+ok alpine:3.7 bash:4.4.19-r1
+ok alpine:3.7 dash:0.5.9.1-r0
+ok alpine:3.7 loksh:6.1-r0
+ok alpine:3.7 mksh:56b-r0
+ok alpine:3.7 zsh:5.4.2-r1
+ok alpine:3.8 bash:4.4.19-r1
+ok alpine:3.8 dash:0.5.10.2-r0
+ok alpine:3.8 loksh:6.3-r0
+ok alpine:3.8 mksh:56c-r0
+ok alpine:3.8 zsh:5.5.1-r0
+ok alpine:3.9 bash:4.4.19-r1
+ok alpine:3.9 dash:0.5.10.2-r0
+ok alpine:3.9 loksh:6.4-r0
+ok alpine:3.9 mksh:56c-r0
+ok alpine:3.9 zsh:5.6.2-r0
+ok alpine:3.10 bash:5.0.0-r0
+ok alpine:3.10 dash:0.5.10.2-r0
+ok alpine:3.10 loksh:6.5-r0
+ok alpine:3.10 mksh:57-r0
+ok alpine:3.10 zsh:5.7.1-r0
+ok alpine:edge bash:5.0.11-r0
+ok alpine:edge dash:0.5.10.2-r0
+ok alpine:edge loksh:6.5-r0
+ok alpine:edge mksh:57-r0
+ok alpine:edge zsh:5.7.1-r0
+./test-all.sh bash | \
+	./process-test-results.pl 
+1..31
+ok bash:multi bash:2.01
+ok bash:multi bash:2.01.1
+ok bash:multi bash:2.02
+ok bash:multi bash:2.02.1
+ok bash:multi bash:2.03
+ok bash:multi bash:2.04
+ok bash:multi bash:2.05
+ok bash:multi bash:3.0
+ok bash:multi bash:3.0.16
+ok bash:multi bash:3.1
+ok bash:multi bash:3.2
+ok bash:multi bash:3.2.48
+ok bash:multi bash:3.2.57
+ok bash:multi bash:4.0
+ok bash:multi bash:4.1
+ok bash:multi bash:4.2
+ok bash:multi bash:4.2.53
+ok bash:multi bash:4.3
+ok bash:multi bash:4.3.30
+ok bash:multi bash:4.4
+ok bash:multi bash:4.4-beta
+ok bash:multi bash:4.4-beta2
+ok bash:multi bash:4.4-rc1
+ok bash:multi bash:4.4-rc2
+ok bash:multi bash:4.4.12
+ok bash:multi bash:4.4.18
+ok bash:multi bash:5.0
+ok bash:multi bash:5.0-alpha
+ok bash:multi bash:5.0-beta
+ok bash:multi bash:5.0-beta2
+ok bash:multi bash:5.0-rc1
+./test-all.sh centos | \
+	./process-test-results.pl 
+1..9
+ok centos:6 bash:48.el6
+ok centos:6 dash:4.el6
+ok centos:6 ksh:37.el6_9
+ok centos:6 mksh:11.el6
+ok centos:6 zsh:9.el6_10
+ok centos:7 bash:31.el7
+ok centos:7 ksh:139.el7
+ok centos:7 mksh:8.el7
+ok centos:7 zsh:31.el7
+./test-all.sh alpine | \
+	./process-test-results.pl 
 1..40
 ok alpine:3.1 bash:4.3.30-r1
 ok alpine:3.1 mksh:50b-r0
@@ -2676,6 +2770,170 @@ ok debian:stretch-slim yash:2.43-1
 ok debian:stretch-slim zsh:5.3.1-4+b3
 ok debian:wheezy-slim bash:4.2+dfsg-0.1+deb7u4
 ok debian:wheezy-slim dash:0.5.7-3
+ok debian:bullseye-slim bash:5.0-4
+ok debian:bullseye-slim dash:0.5.10.2-6
+ok debian:bullseye-slim ksh:93u+20120801-3.4+b1
+ok debian:bullseye-slim mksh:57-1
+ok debian:bullseye-slim posh:0.13.2
+ok debian:bullseye-slim yash:2.48-1+b1
+ok debian:bullseye-slim zsh:5.7.1-1+b1
+./test-all.sh minix | \
+	./process-test-results.pl 
+1..5
+ok minix:3.4.0 bash:4.4
+ok minix:3.4.0 dash:0.5.8
+ok minix:3.4.0 mksh:51nb1
+ok minix:3.4.0 pdksh:5.2.14nb7
+not ok minix:3.4.0 posh:0.12.5
+# Wrong exit code: 1
+
+./test-all.sh netbsd | \
+	./process-test-results.pl 
+1..12
+ok netbsd:7.1.2-x86_64 dash:0.5.10.2
+ok netbsd:7.1.2-x86_64 mksh:57
+ok netbsd:7.1.2-x86_64 pdksh:5.2.14nb7
+ok netbsd:7.1.2-x86_64 zsh:5.7.1nb1
+ok netbsd:8.0-x86_64 dash:0.5.10.2
+ok netbsd:8.0-x86_64 mksh:57
+ok netbsd:8.0-x86_64 pdksh:5.2.14nb7
+ok netbsd:8.0-x86_64 zsh:5.7.1nb1
+ok netbsd:8.1-x86_64 dash:0.5.10.2
+ok netbsd:8.1-x86_64 mksh:57
+ok netbsd:8.1-x86_64 pdksh:5.2.14nb7
+ok netbsd:8.1-x86_64 zsh:5.7.1nb1
+./test-all.sh opensuse | \
+	./process-test-results.pl 
+1..10
+ok opensuse:leap bash:4.4-lp151.9.53
+ok opensuse:leap dash:0.5.8-lp151.2.3
+ok opensuse:leap ksh:93vu-lp151.2.24
+ok opensuse:leap mksh:56c-lp151.2.3
+ok opensuse:leap zsh:5.6-lp151.1.3
+ok opensuse:tumbleweed bash:5.0-8.1
+ok opensuse:tumbleweed dash:0.5.10-1.5
+ok opensuse:tumbleweed ksh:93vu-1.8
+ok opensuse:tumbleweed mksh:57-2.1
+ok opensuse:tumbleweed zsh:5.7.1-1.4
+./test-all.sh osx | \
+	./process-test-results.pl 
+1..7
+ok osx:10.13.3 bash:bash:5.0.11
+ok osx:10.13.3 dash:dash:0.5.10.2_1
+ok osx:10.13.3 ksh:ksh:93u+
+ok osx:10.13.3 mksh:mksh:57
+not ok osx:10.13.3 posh:posh:0.13.2
+# Wrong exit code: 1
+
+ok osx:10.13.3 yash:yash:2.48
+ok osx:10.13.3 zsh:zsh:5.7.1
+./test-all.sh ubuntu | \
+	./process-test-results.pl 
+1..43
+ok ubuntu:artful bash:4.4-5ubuntu1
+ok ubuntu:artful dash:0.5.8-2.3ubuntu1
+ok ubuntu:bionic bash:4.4.18-2ubuntu1.2
+ok ubuntu:bionic dash:0.5.8-2.10
+ok ubuntu:bionic ksh:93u+20120801-3.1ubuntu1
+ok ubuntu:bionic mksh:56c-1
+ok ubuntu:bionic posh:0.13.1
+ok ubuntu:bionic yash:2.46-1
+ok ubuntu:bionic zsh:5.4.2-3ubuntu3.1
+ok ubuntu:trusty bash:4.3-7ubuntu1.7
+ok ubuntu:trusty dash:0.5.7-4ubuntu1
+ok ubuntu:trusty ksh:93u+20120801-1ubuntu0.14.04.1
+ok ubuntu:trusty mksh:46-2ubuntu3
+ok ubuntu:trusty pdksh:46-2ubuntu3
+ok ubuntu:trusty posh:0.12.3
+ok ubuntu:trusty yash:2.35-2
+ok ubuntu:trusty zsh:5.0.2-3ubuntu6.3
+ok ubuntu:xenial bash:4.3-14ubuntu1.4
+ok ubuntu:xenial dash:0.5.8-2.1ubuntu2
+ok ubuntu:xenial ksh:93u+20120801-2ubuntu0.16.04.1
+ok ubuntu:xenial mksh:52c-2
+ok ubuntu:xenial posh:0.12.6
+ok ubuntu:xenial yash:2.39-1build1
+ok ubuntu:xenial zsh:5.1.1-1ubuntu2.3
+ok ubuntu:zesty bash:4.4-2ubuntu1.1
+ok ubuntu:zesty dash:0.5.8-2.3ubuntu1
+ok ubuntu:yakkety bash:4.3-15ubuntu1.1
+ok ubuntu:yakkety dash:0.5.8-2.3ubuntu1
+ok ubuntu:precise bash:4.2-2ubuntu2.6
+ok ubuntu:precise dash:0.5.7-2ubuntu2
+ok ubuntu:precise ksh:93u-1
+ok ubuntu:precise mksh:40.4-3
+ok ubuntu:precise pdksh:5.2.14-26ubuntu1
+ok ubuntu:precise posh:0.10
+ok ubuntu:precise yash:2.29-1
+ok ubuntu:precise zsh:4.3.17-1ubuntu1
+ok ubuntu:disco bash:5.0-3ubuntu1.1
+ok ubuntu:disco dash:0.5.10.2-4ubuntu1
+ok ubuntu:disco ksh:93u+20120801-3.1ubuntu1
+ok ubuntu:disco mksh:57-1
+ok ubuntu:disco posh:0.13.2
+ok ubuntu:disco yash:2.48-1
+ok ubuntu:disco zsh:5.5.1-1ubuntu3
+./test-all.sh debian | \
+	./process-test-results.pl 
+1..65
+ok debian:etch bash:3.1dfsg-8
+ok debian:etch dash:0.5.3-7
+ok debian:etch ksh:93r-1
+ok debian:etch mksh:28.0-3
+ok debian:etch pdksh:5.2.14-20
+ok debian:etch posh:0.5.4
+ok debian:etch zsh:4.3.2-25
+ok debian:lenny bash:3.2-4
+ok debian:lenny dash:0.5.4-12
+ok debian:lenny ksh:93s+20080202-1
+ok debian:lenny mksh:35.2-3
+ok debian:lenny pdksh:5.2.14-23
+ok debian:lenny posh:0.6.13
+ok debian:lenny zsh:4.3.6-6
+ok debian:squeeze bash:4.1-3
+ok debian:squeeze dash:0.5.5.1-7.4
+ok debian:squeeze ksh:93s+20080202-1
+ok debian:squeeze mksh:39.3.20100725-1
+ok debian:squeeze pdksh:5.2.14-25
+ok debian:squeeze posh:0.8.5
+ok debian:squeeze zsh:4.3.10-14
+ok debian:wheezy bash:4.2+dfsg-0.1+deb7u3
+ok debian:wheezy dash:0.5.7-3
+ok debian:wheezy ksh:93u+-1.2
+ok debian:wheezy mksh:40.9.20120630-7
+ok debian:wheezy pdksh:40.9.20120630-7
+ok debian:wheezy posh:0.10.2
+ok debian:wheezy yash:2.30-2
+ok debian:wheezy zsh:4.3.17-1
+ok debian:buster-slim bash:5.0-4
+ok debian:buster-slim dash:0.5.10.2-5
+ok debian:buster-slim ksh:93u+20120801-3.4
+ok debian:buster-slim mksh:57-1
+ok debian:buster-slim posh:0.13.2
+ok debian:buster-slim yash:2.48-1
+ok debian:buster-slim zsh:5.7.1-1
+ok debian:jessie-slim bash:4.3-11+deb8u2
+ok debian:jessie-slim dash:0.5.7-4+b1
+ok debian:jessie-slim ksh:93u+20120801-1
+ok debian:jessie-slim mksh:50d-5
+ok debian:jessie-slim pdksh:50d-5
+ok debian:jessie-slim posh:0.12.3
+ok debian:jessie-slim yash:2.36-1
+ok debian:jessie-slim zsh:5.0.7-5+b1
+ok debian:sid-slim bash:5.0-4
+ok debian:sid-slim dash:0.5.10.2-6
+ok debian:sid-slim ksh:93u+20120801-3.4+b1
+ok debian:sid-slim mksh:57-1
+ok debian:sid-slim posh:0.13.2
+ok debian:sid-slim yash:2.48-1+b1
+ok debian:sid-slim zsh:5.7.1-1+b1
+ok debian:stretch-slim bash:4.4-5
+ok debian:stretch-slim dash:0.5.8-2.4
+ok debian:stretch-slim ksh:93u+20120801-3.1
+ok debian:stretch-slim mksh:54-2+b4
+ok debian:stretch-slim posh:0.12.6+b1
+ok debian:stretch-slim yash:2.43-1
+ok debian:stretch-slim zsh:5.3.1-4+b3
 ok debian:bullseye-slim bash:5.0-4
 ok debian:bullseye-slim dash:0.5.10.2-6
 ok debian:bullseye-slim ksh:93u+20120801-3.4+b1
