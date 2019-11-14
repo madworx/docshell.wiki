@@ -1,6 +1,6 @@
 # Shell and operating system compatability report
 
-This report was generated at 2019-11-14 21:43:35, from git commit [91e65c3](https://github.com/madworx/docshell/commit/91e65c39d42d73cbd7392ca4ba202ebe13179e29).
+This report was generated at 2019-11-14 22:04:49, from git commit [9fb59f3](https://github.com/madworx/docshell/commit/9fb59f30bb4e60dbca82002479e1d45b282688ce).
 
 ## Alpine Linux
 Alpine
@@ -40,14 +40,16 @@ Multiple versions of the `bash` shell, compiled and run on [debian/buster](https
 ## CentOS
 CentOS
 
-| Operating system | bash      | dash   | ksh       | mksh    | zsh           |
-|------------------|-----------|--------|-----------|---------|---------------|
-| CentOS 8         | ❌8.el8_0  |        | ✅252.el8  | ❌5.el8  | ❌6.el8        |
-| CentOS 7         | ✅33.el7,  |        | ✅139.el7, | ✅8.el7  | ✅33.el7,      |
-|                  | ✅31.el7,  |        | ✅137.el7  |         | ✅31.el7,      |
-|                  | ✅30.el7   |        |           |         | ✅28.el7       |
-| CentOS 6         | ✅48.el6   | ✅4.el6 | ✅37.el6_9 | ✅11.el6 | ✅9.el6_10,    |
-|                  |           |        |           |         | ✅8.el6.centos |
+| Operating system | bash      | dash   | ksh        | mksh    | zsh           |
+|------------------|-----------|--------|------------|---------|---------------|
+| CentOS 8         | ❌8.el8_0, |        | ❌20120801, | ❌56c,   | ❌6.el8,       |
+|                  | ❌4.4.19   |        | ✅252.el8   | ❌5.el8  | ❌5.5.1        |
+| CentOS 7         | ✅33.el7,  |        | ❌20120801, | ❌46,    | ✅33.el7,      |
+|                  | ✅31.el7,  |        | ✅139.el7,  | ✅8.el7  | ✅31.el7,      |
+|                  | ✅30.el7,  |        | ✅137.el7   |         | ✅28.el7,      |
+|                  | ❌4.2.46   |        |            |         | ❌5.0.2        |
+| CentOS 6         | ✅48.el6   | ✅4.el6 | ✅37.el6_9  | ✅11.el6 | ✅9.el6_10,    |
+|                  |           |        |            |         | ✅8.el6.centos |
 
 
 
