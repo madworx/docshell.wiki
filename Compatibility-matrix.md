@@ -1,6 +1,6 @@
 # Shell and operating system compatability report
 
-This report was generated at 2019-11-14 22:04:49, from git commit [9fb59f3](https://github.com/madworx/docshell/commit/9fb59f30bb4e60dbca82002479e1d45b282688ce).
+This report was generated at 2019-11-15 08:31:30, from git commit [def2fcc](https://github.com/madworx/docshell/commit/def2fccc226e06650ce15cf5915807a17904e0a5).
 
 ## Alpine Linux
 Alpine
@@ -63,7 +63,7 @@ CentOS
 |                       | ✅4.4.18-3.1           | ✅0.5.10.2-1, | ✅93u+20120801-3.4,    | ✅56c-1           |                  |            | ✅2.48-1,    | ✅5.6.2-3,         |
 |                       |                       | ✅0.5.8-2.10  | ✅93u+20120801-3.2,    |                  |                  |            | ✅2.47-1     | ✅5.5.1-1+b1       |
 |                       |                       |              | ✅93u+20120801-3.1     |                  |                  |            |             |                   |
-| Debian Bullseye       | ✅5.0-4                | ✅0.5.10.2-6  | ✅2020.0.0-1,          | ✅57-4, ✅57-1     |                  | ✅0.13.2    | ✅2.49-1,    | ✅5.7.1-1+b1       |
+| Debian Bullseye       | ✅5.0-5, ✅5.0-4        | ✅0.5.10.2-6  | ✅2020.0.0-1,          | ✅57-4, ✅57-1     |                  | ✅0.13.2    | ✅2.49-1,    | ✅5.7.1-1+b1       |
 |                       |                       |              | ✅93u+20120801-3.4+b1  |                  |                  |            | ✅2.48-1+b1  |                   |
 | Debian 10 (Buster)    | ✅5.0-4, ✅5.0-2,       | ✅0.5.10.2-5, | ✅93u+20120801-3.4,    | ✅57-1, ✅56c-3,   |                  | ✅0.13.2,   | ✅2.48-1,    | ✅5.7.1-1,         |
 |                       | ✅4.4.18-3.1           | ✅0.5.10.2-1, | ✅93u+20120801-3.1     | ✅56c-2, ✅56c-1   |                  | ✅0.13.1    | ✅2.47-1     | ✅5.6.2-3,         |
